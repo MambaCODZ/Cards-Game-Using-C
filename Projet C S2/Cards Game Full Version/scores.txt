@@ -1,0 +1,168 @@
+Partie terminee : Partie arretee apres 20 tours.
+Tours joues : 20
+Score final -> J1: 34 cartes | J2: 18 cartes
+
+Partie terminee : Partie arretee apres 20 tours.
+Tours joues : 20
+Score final -> J1: 26 cartes | J2: 26 cartes
+
+Partie terminee : Partie arretee apres 20 tours.
+Tours joues : 20
+Score final -> J1: 22 cartes | J2: 30 cartes
+
+Partie terminee : Partie arretee apres 20 tours.
+Tours joues : 20
+Score final -> J1: 36 cartes | J2: 16 cartes
+
+Partie terminee : Partie arretee apres 20 tours.
+Tours joues : 20
+Score final -> J1: 16 cartes | J2: 36 cartes
+
+Partie terminee : Partie arretee apres 20 tours.
+Tours joues : 20
+Score final -> J1: 26 cartes | J2: 26 cartes
+
+Partie terminee : Partie arretee apres 20 tours.
+Tours joues : 20
+Score final -> J1: 30 cartes | J2: 22 cartes
+
+Partie terminee : Partie arretee apres 20 tours.
+Tours joues : 20
+Score final -> J1: 22 cartes | J2: 30 cartes
+
+Partie terminee : Partie arretee apres 20 tours.
+Tours joues : 20
+Score final -> J1: 26 cartes | J2: 26 cartes
+
+Partie terminee : Partie arretee apres 20 tours.
+Tours joues : 20
+Score final -> J1: 32 cartes | J2: 20 cartes
+
+Partie terminee : Partie arretee apres 20 tours.
+Tours joues : 20
+Score final -> J1: 24 cartes | J2: 28 cartes
+
+Partie terminee : Partie arretee apres 20 tours.
+Tours joues : 20
+Score final -> J1: 28 cartes | J2: 24 cartes
+
+Partie terminee : Partie arretee apres 20 tours.
+Tours joues : 20
+Score final -> J1: 26 cartes | J2: 26 cartes
+
+Date et heure   : 2026-04-04 17:48:05
+Partie terminee : Partie arretee apres 20 tours.
+Tours joues : 20
+Score final -> J1: 30 cartes | J2: 22 cartes
+
+Date et heure   : 2026-04-09 15:18:27
+Partie terminee : Partie arretee apres 20 tours.
+Tours joues : 20
+Score final -> J1: 24 cartes | J2: 28 cartes
+
+Date et heure   : 2026-04-11 17:21:44
+Partie terminee : Joueur 2 gagne !
+Tours joues : 20
+Score final -> J1: 18 cartes | J2: 34 cartes
+
+Date et heure   : 2026-04-11 17:35:28
+Partie terminee : Joueur 1 gagne !
+Tours joues : 20
+Score final -> J1: 28 cartes | J2: 24 cartes
+
+Date et heure   : 2026-04-16 17:55:12
+Partie terminee : Joueur 2 gagne !
+Tours joues : 20
+Score final -> J1: 24 cartes | J2: 28 cartes
+
+Date et heure   : 2026-04-16 18:00:37
+Partie terminee : Joueur 1 gagne !
+Tours joues : 20
+Score final -> J1: 32 cartes | J2: 20 cartes
+
+Date et heure   : 2026-04-16 18:04:01
+Partie terminee : Joueur 1 gagne !
+Tours joues : 20
+Score final -> J1: 32 cartes | J2: 20 cartes
+
+Date et heure   : 2026-04-16 18:04:08
+Partie terminee : Joueur 2 gagne !
+Tours joues : 20
+Score final -> J1: 22 cartes | J2: 30 cartes
+
+Date et heure   : 2026-04-16 18:04:22
+Partie terminee : Joueur 1 gagne !
+Tours joues : 20
+Score final -> J1: 28 cartes | J2: 24 cartes
+
+Date et heure   : 2026-04-16 18:04:36
+Partie terminee : Joueur 2 gagne !
+Tours joues : 20
+Score final -> J1: 20 cartes | J2: 32 cartes
+
+Date et heure   : 2026-04-16 18:04:46
+Partie terminee : Joueur 1 gagne !
+Tours joues : 20
+Score final -> J1: 28 cartes | J2: 24 cartes
+
+Date et heure   : 2026-04-16 18:04:54
+Partie terminee : Joueur 2 gagne !
+Tours joues : 20
+Score final -> J1: 20 cartes | J2: 32 cartes
+
+Date et heure   : 2026-04-16 18:05:03
+Partie terminee : Joueur 2 gagne !
+Tours joues : 20
+Score final -> J1: 18 cartes | J2: 34 cartes
+
+Date et heure   : 2026-04-16 18:09:08
+Partie terminee : Joueur 2 gagne !
+Tours joues : 20
+Score final -> J1: 18 cartes | J2: 34 cartes
+
+Date et heure   : 2026-04-16 19:53:37
+Partie terminee : Joueur 2 gagne !
+Tours joues : 20
+Score final -> J1: 12 cartes | J2: 40 cartes
+
+Date et heure   : 2026-04-16 20:04:49
+Partie terminee : Joueur 2 gagne !
+Tours joues : 20
+Score final -> J1: 24 cartes | J2: 28 cartes
+
+Date et heure   : 2026-04-16 20:12:10
+Partie terminee : Joueur 1 gagne !
+Tours joues : 20
+Score final -> J1: 30 cartes | J2: 22 cartes
+
+Date et heure   : 2026-04-16 20:13:01
+Partie terminee : Joueur 2 gagne !
+Tours joues : 20
+Score final -> J1: 24 cartes | J2: 28 cartes
+
+Date et heure   : 2026-04-16 20:14:16
+Partie terminee : Joueur 2 gagne !
+Tours joues : 20
+Score final -> J1: 20 cartes | J2: 32 cartes
+
+Date et heure   : 2026-04-16 20:24:55
+Partie terminee : Joueur 1 gagne !
+Tours joues : 20
+Score final -> J1: 28 cartes | J2: 24 cartes
+
+Date et heure   : 2026-04-16 20:26:54
+Partie terminee : Joueur 1 gagne !
+Tours joues : 20
+Score final -> J1: 30 cartes | J2: 22 cartes
+
+Date et heure   : 2026-04-16 22:44:44
+Partie terminee : Joueur 1 gagne !
+Tours joues : 20
+Score final -> J1: 32 cartes | J2: 20 cartes
+
+Date et heure   : 2026-04-16 22:45:21
+Partie terminee : Joueur 2 gagne !
+Tours joues : 20
+Score final -> J1: 20 cartes | J2: 32 cartes
+
+Date et heure   : 2026-04-17 09:07:25

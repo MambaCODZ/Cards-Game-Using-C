@@ -1,0 +1,195 @@
+# depslib dependency file v1.0
+1775920906 source:c:\users\medno\documents\work ihec\algo 2eme sem\jeu de batailles\main.c
+	<stdio.h>
+	"jeu.h"
+
+1775926071 source:c:\users\medno\documents\work ihec\algo 2eme sem\jeu de batailles\jeu.c
+	"jeu.h"
+	<stdio.h>
+	<stdlib.h>
+
+1775924867 c:\users\medno\documents\work ihec\algo 2eme sem\jeu de batailles\jeu.h
+	"file.h"
+	"pile.h"
+	"liste.h"
+
+1775923223 c:\users\medno\documents\work ihec\algo 2eme sem\jeu de batailles\file.h
+	"carte.h"
+
+1775921035 c:\users\medno\documents\work ihec\algo 2eme sem\jeu de batailles\carte.h
+
+1775924179 c:\users\medno\documents\work ihec\algo 2eme sem\jeu de batailles\pile.h
+	"carte.h"
+	"file.h"
+
+1775926713 c:\users\medno\documents\work ihec\algo 2eme sem\jeu de batailles\liste.h
+	"carte.h"
+
+1775924502 source:c:\users\medno\documents\work ihec\algo 2eme sem\jeu de batailles\file.c
+	<stdlib.h>
+	"file.h"
+
+1775922993 source:c:\users\medno\documents\work ihec\algo 2eme sem\jeu de batailles\carte.c
+	"carte.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1775924497 source:c:\users\medno\documents\work ihec\algo 2eme sem\jeu de batailles\pile.c
+	"pile.h"
+	"file.h"
+	<stdlib.h>
+
+1775320956 source:c:\users\medno\documents\work ihec\algo 2eme sem\jeu de batailles\liste.c
+	"liste.h"
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+
+1776365357 source:c:\users\louay\onedrive\bureau\jeu de batailles\carte.c
+	"carte.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1776375917 c:\users\louay\onedrive\bureau\jeu de batailles\carte.h
+
+1776367607 source:c:\users\louay\onedrive\bureau\jeu de batailles\file.c
+	<stdlib.h>
+	"file.h"
+
+1776367609 c:\users\louay\onedrive\bureau\jeu de batailles\file.h
+	"carte.h"
+
+1776367278 source:c:\users\louay\onedrive\bureau\jeu de batailles\liste.c
+	"liste.h"
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+
+1776365357 c:\users\louay\onedrive\bureau\jeu de batailles\liste.h
+	"carte.h"
+
+1776366991 source:c:\users\louay\onedrive\bureau\jeu de batailles\main.c
+	<stdio.h>
+	"jeu.h"
+	<stdlib.h>
+
+1776366851 c:\users\louay\onedrive\bureau\jeu de batailles\jeu.h
+	"file.h"
+	"pile.h"
+	"liste.h"
+
+1776365357 c:\users\louay\onedrive\bureau\jeu de batailles\pile.h
+	"carte.h"
+	"file.h"
+
+1776371184 source:c:\users\louay\onedrive\bureau\jeu de batailles\pile.c
+	"pile.h"
+	"file.h"
+	<stdlib.h>
+
+1776374048 source:c:\users\louay\onedrive\bureau\jeu de batailles\jeu.c
+	"jeu.h"
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+
+1776375917 source:c:\users\louay\onedrive\bureau\projet c s2\cards game full version\carte.c
+	"carte.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1776375917 c:\users\louay\onedrive\bureau\projet c s2\cards game full version\carte.h
+
+1776367607 source:c:\users\louay\onedrive\bureau\projet c s2\cards game full version\file.c
+	<stdlib.h>
+	"file.h"
+
+1776367609 c:\users\louay\onedrive\bureau\projet c s2\cards game full version\file.h
+	"carte.h"
+
+1776374048 source:c:\users\louay\onedrive\bureau\projet c s2\cards game full version\jeu.c
+	"jeu.h"
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+
+1776366851 c:\users\louay\onedrive\bureau\projet c s2\cards game full version\jeu.h
+	"file.h"
+	"pile.h"
+	"liste.h"
+
+1776365357 c:\users\louay\onedrive\bureau\projet c s2\cards game full version\pile.h
+	"carte.h"
+	"file.h"
+
+1776365357 c:\users\louay\onedrive\bureau\projet c s2\cards game full version\liste.h
+	"carte.h"
+
+1776367278 source:c:\users\louay\onedrive\bureau\projet c s2\cards game full version\liste.c
+	"liste.h"
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+
+1776371184 source:c:\users\louay\onedrive\bureau\projet c s2\cards game full version\pile.c
+	"pile.h"
+	"file.h"
+	<stdlib.h>
+
+1776411017 source:c:\users\louay\onedrive\bureau\projet c s2\cards game full version\main.c
+	<stdio.h>
+	"jeu.h"
+	<stdlib.h>
+
+1776375917 source:c:\users\louay\onedrive\bureau\ihec\projets ihec 25-26\projet c s2\cards game full version\carte.c
+	"carte.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1776375917 c:\users\louay\onedrive\bureau\ihec\projets ihec 25-26\projet c s2\cards game full version\carte.h
+
+1776367607 source:c:\users\louay\onedrive\bureau\ihec\projets ihec 25-26\projet c s2\cards game full version\file.c
+	<stdlib.h>
+	"file.h"
+
+1776367609 c:\users\louay\onedrive\bureau\ihec\projets ihec 25-26\projet c s2\cards game full version\file.h
+	"carte.h"
+
+1776374048 source:c:\users\louay\onedrive\bureau\ihec\projets ihec 25-26\projet c s2\cards game full version\jeu.c
+	"jeu.h"
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+
+1776366851 c:\users\louay\onedrive\bureau\ihec\projets ihec 25-26\projet c s2\cards game full version\jeu.h
+	"file.h"
+	"pile.h"
+	"liste.h"
+
+1776365357 c:\users\louay\onedrive\bureau\ihec\projets ihec 25-26\projet c s2\cards game full version\pile.h
+	"carte.h"
+	"file.h"
+
+1776365357 c:\users\louay\onedrive\bureau\ihec\projets ihec 25-26\projet c s2\cards game full version\liste.h
+	"carte.h"
+
+1776367278 source:c:\users\louay\onedrive\bureau\ihec\projets ihec 25-26\projet c s2\cards game full version\liste.c
+	"liste.h"
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+
+1776413201 source:c:\users\louay\onedrive\bureau\ihec\projets ihec 25-26\projet c s2\cards game full version\main.c
+	<stdio.h>
+	"jeu.h"
+	<stdlib.h>
+
+1776371184 source:c:\users\louay\onedrive\bureau\ihec\projets ihec 25-26\projet c s2\cards game full version\pile.c
+	"pile.h"
+	"file.h"
+	<stdlib.h>
+

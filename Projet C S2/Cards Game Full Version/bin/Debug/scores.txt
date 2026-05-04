@@ -1,0 +1,10 @@
+Partie terminee : Joueur 1 gagne !
+Tours joues : 20
+Score final -> J1: 28 cartes | J2: 24 cartes
+
+Date et heure   : 2026-04-16 23:35:52
+Partie terminee : Joueur 2 gagne !
+Tours joues : 20
+Score final -> J1: 18 cartes | J2: 34 cartes
+
+Date et heure   : 2026-04-17 11:05:42
